@@ -1,0 +1,20 @@
+# Local Python environments and build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Demo password-manager local data (never commit real credentials)
+/Day-29/password_manager/data.txt
+/Day-30/password_manager_2.0/data.json
+/Day-30/password_manager_2.0/data.txt
+
+# Local-generated data from exercises
+/Day-20/Snake/snake_score.txt
+/Day-25/us-states-game/missed_states.csv
